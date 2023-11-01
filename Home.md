@@ -1,1 +1,1 @@
-The V-HAB Wiki is located on the TUM Wiki, located here: https://wiki.tum.de/display/vhab/V-HAB+Dokumentation+Startseite
+The V-HAB Wiki is located on the TUM Wiki, located here: https://collab.dvb.bayern/display/TUMvhab/V-HAB+Dokumentation+Startseite
